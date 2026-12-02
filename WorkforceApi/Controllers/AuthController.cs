@@ -147,5 +147,5 @@ public class AuthController : ControllerBase
 		// return token as string
 		return new JwtSecurityTokenHandler().WriteToken(token);
 	}
-
+	
 }
